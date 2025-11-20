@@ -2,8 +2,6 @@
 
 Müasir, Node.js və EJS əsaslı ikon paylaşım platformu.
 
-🔗 **Demo:** https://icons-navy-beta.vercel.app/
-
 ## Xüsusiyyətlər
 
 - 🎨 Müasir və responsive interfeys
@@ -57,3 +55,4 @@ Kartlar: ```#ffffff```<br>
 Düymələr: ```#f5f6fa```<br>
 Düymə hover: ```#edce3c```<br>
 Kart hover: ```#eceef2```<br>
+
