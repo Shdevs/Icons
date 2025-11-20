@@ -1,79 +1,59 @@
 # İkon Paylaşım Platformu
 
-Modern, Node.js ve EJS tabanlı ikon paylaşım platformu.
+Müasir, Node.js və EJS əsaslı ikon paylaşım platformu.
 
-## Özellikler
+🔗 **Demo:** https://icons-navy-beta.vercel.app/
 
-- 🎨 Modern ve responsive arayüz
-- 🔍 Gerçek zamanlı arama
-- 📤 PNG dosya yükleme (sürükle-bırak destekli)
-- 💾 LocalStorage ile veri saklama
-- 🗑️ İkon silme
-- ⬇️ İkon indirme
-- 📱 Mobil uyumlu tasarım
+## Xüsusiyyətlər
 
-## Kurulum
+- 🎨 Müasir və responsive interfeys
+- 🔍 Real vaxtda axtarış
+- 📤 PNG formatında ikon yükləmə (sürüşdürüb-buraxma dəstəyi)
+- 💾 LocalStorage vasitəsilə məlumat saxlanması
+- 🗑️ İkon silmə funksiyası
+- ⬇️ İkon endirmə
+- 📱 Mobil uyğun dizayn
 
-1. Bağımlılıkları yükleyin:
+## Quraşdırma
+
+1. Asılılıqları quraşdırın: ```npm install```
+2. Serveri işə salın: ```npm start```
+3. Developer mod: ```npm run dev```
+4. Brauzerdə açın: ```http://localhost:3000```
+
+**İstifadə Olunan Texnologiyalar**<br>
+Node.js — Backend mühiti<br>
+Express.js — Web framework<br>
+EJS — Template engine<br>
+Multer — Fayl yükləmə middleware-fs-extra — Fayl sistemi əməliyyatları<br>
+
+**Proyekt Strukturu**
 ```bash
-npm install
-```
-
-2. Sunucuyu başlatın:
-```bash
-npm start
-```
-
-Geliştirme modu için (otomatik yeniden başlatma):
-```bash
-npm run dev
-```
-
-3. Tarayıcınızda açın:
-```
-http://localhost:3000
-```
-
-## Kullanılan Teknolojiler
-
-- **Node.js** - Backend runtime
-- **Express.js** - Web framework
-- **EJS** - Template engine
-- **Multer** - Dosya yükleme middleware
-- **fs-extra** - Dosya sistemi işlemleri
-
-## Proje Yapısı
-
-```
 icons/
 ├── server.js          # Express server
-├── package.json        # Bağımlılıklar
-├── views/             # EJS templates
+├── package.json       # Asılılıqlar
+├── views/             # EJS şablonları
 │   └── index.ejs
-├── public/            # Static dosyalar
+├── public/            # Statik fayllar
 │   ├── css/
 │   │   └── style.css
 │   └── js/
 │       └── main.js
-├── uploads/           # Yüklenen ikonlar
-└── data/              # JSON veri dosyası
+├── uploads/           # Yüklənmiş ikonlar
+└── data/              # JSON məlumat faylı
     └── icons.json
 ```
 
-## API Endpoints
+**API Endpoints**<br>
+GET / — Ana səhifə<br>
+GET /api/icons — Bütün ikonları gətir<br>
+GET /api/search?q=query — İkon axtar<br>
+POST /api/upload — İkon yüklə<br>
+DELETE /api/icon/:id — İkon sil<br>
 
-- `GET /` - Ana sayfa
-- `GET /api/icons` - Tüm ikonları getir
-- `GET /api/search?q=query` - İkon ara
-- `POST /api/upload` - İkon yükle
-- `DELETE /api/icon/:id` - İkon sil
-
-## Renkler
-
-- Arka plan: `#f5f6fa`
-- Kartlar: `#ffffff`
-- Düğmeler: `#f5f6fa`
-- Düğme hover: `#edce3c`
-- Kart hover: `#eceef2`
-
-
+**Rənglər**<br>
+Arxa fon: ```#f5f6fa```<br>
+Kartlar: ```#ffffff```<br>
+Düymələr: ```#f5f6fa```<br>
+Düymə hover: ```#edce3c```<br>
+Kart hover: ```#eceef2```<br>
